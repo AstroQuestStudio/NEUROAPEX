@@ -710,17 +710,15 @@ fn drum_bar(song: &SongDef, ctx: &BarCtx, p: &mut BarPlan) {
         } else {
             1
         };
-        for s in 0..16 {
+        for (s, hit) in p.snare.iter_mut().enumerate() {
             if s % every == 0 {
                 let t = (ctx.bar as f32 * 16.0 + s as f32) / (ctx.bars.max(1) as f32 * 16.0);
-                p.snare[s] = (40.0 + 87.0 * t) as u8;
+                *hit = (40.0 + 87.0 * t) as u8;
             }
         }
         p.clap = [0; 16];
         if last {
-            for s in 12..16 {
-                p.kick[s] = 0;
-            }
+            p.kick[12..16].fill(0);
         }
         return;
     }
@@ -738,9 +736,7 @@ fn drum_bar(song: &SongDef, ctx: &BarCtx, p: &mut BarPlan) {
                     p.snare[s] = (70 + (s - 8) * 8) as u8;
                     p.clap[s] = 0;
                 }
-                for s in 8..16 {
-                    p.kick[s] = 0;
-                }
+                p.kick[8..16].fill(0);
             }
             _ => {
                 let seq = [(8usize, 2u8), (10, 2), (12, 1), (13, 1), (14, 0), (15, 0)];
