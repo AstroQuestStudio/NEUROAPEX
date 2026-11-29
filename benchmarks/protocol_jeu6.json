@@ -1,0 +1,26 @@
+{
+  "track": "Circuit de Monaco",
+  "pop": 200,
+  "generations": 60,
+  "seeds": 10,
+  "strategies": [
+    {"name": "Apex Evolution", "finished": 10, "median": 22.547, "std": 1.163, "ci95": [21.855, 23.821], "laps": [21.605455, 24.91754, 23.673975, 24.208778, 23.43384, 22.590265, 22.105112, 22.50287, 20.97765, 22.078146]},
+    {"name": "μ+λ ES", "finished": 10, "median": 23.021, "std": 0.896, "ci95": [22.818, 23.687], "laps": [22.817877, 25.587372, 22.849108, 23.494452, 22.369562, 23.025768, 24.348234, 22.80974, 23.016756, 23.348906]},
+    {"name": "Mirrored ES", "finished": 8, "median": 23.249, "std": 0.659, "ci95": [22.456, 511.314], "laps": [23.627998, 23.182178, 24.049532, 999.0, 23.26129, 22.456196, 23.23597, 999.0, 22.39671, 21.923647]},
+    {"name": "Darwin", "finished": 10, "median": 24.807, "std": 2.077, "ci95": [23.620, 26.544], "laps": [23.212934, 29.968958, 26.543716, 26.445248, 24.099928, 23.729053, 26.734795, 24.02706, 25.513706, 22.755411]}
+  ],
+  "generations_to_reach": [
+    {"name": "Apex Evolution", "thresholds_s": [23.5, 23.0, 22.6], "median_generation": [34, 54, 60]},
+    {"name": "μ+λ ES", "thresholds_s": [23.5, 23.0, 22.6], "median_generation": [55, null, null]},
+    {"name": "Mirrored ES", "thresholds_s": [23.5, 23.0, 22.6], "median_generation": [60, null, null]},
+    {"name": "Darwin", "thresholds_s": [23.5, 23.0, 22.6], "median_generation": [null, null, null]}
+  ],
+  "pairs": [
+    {"a": "Apex Evolution", "b": "μ+λ ES", "p": 0.2413},
+    {"a": "Apex Evolution", "b": "Mirrored ES", "p": 0.3447},
+    {"a": "Apex Evolution", "b": "Darwin", "p": 0.0073},
+    {"a": "μ+λ ES", "b": "Mirrored ES", "p": 0.6776},
+    {"a": "μ+λ ES", "b": "Darwin", "p": 0.0257},
+    {"a": "Mirrored ES", "b": "Darwin", "p": 0.1620}
+  ]
+}

@@ -1,0 +1,37 @@
+35 circuits (official)
+circuit                                      km réel long. u  conf. réduit croise écart m R min u  oracle
+Autodromo Nazionale Monza                       5.79    4030      0      0 false     0.0    13.8  boucle, tour lancé 42.2 s
+Red Bull Ring                                   4.32    3006      0      0 false     0.0    10.9  boucle, tour lancé 39.4 s
+Circuit de Spa-Francorchamps                    7.00    4859      0     10 false     6.8    14.1  boucle, tour lancé 62.8 s
+Silverstone Circuit                             5.89    4096      0      2 false     5.8    13.5  boucle, tour lancé 51.7 s
+Circuit de Monaco                               3.34    2275      0    459 false    18.8    14.6  boucle, tour lancé 41.3 s
+Bahrain International Circuit                   5.41    3768      0      0 false     0.0    12.6  boucle, tour lancé 50.3 s
+Jeddah Corniche Circuit                         6.17    3798      0    422 false     9.5    26.2  boucle, tour lancé 47.2 s
+Albert Park Circuit                             5.28    3679      0      0 false     0.0    16.2  boucle, tour lancé 45.3 s
+Shanghai International Circuit                  5.45    3763      0     95 false    12.7    18.8  boucle, tour lancé 54.0 s
+Miami International Autodrome                   5.41    3766      0    223 false    10.6    13.0  boucle, tour lancé 50.2 s
+Autodromo Enzo e Dino Ferrari                   4.91    3418      0      0 false     0.0    15.5  boucle, tour lancé 42.3 s
+Circuit Gilles Villeneuve                       4.36    3028      0     94 false     8.2    13.6  boucle, tour lancé 38.6 s
+Circuit de Barcelona-Catalunya                  4.66    3240      0      0 false     0.0    19.2  boucle, tour lancé 45.5 s
+Hungaroring                                     4.38    3042      0      0 false     0.0    19.6  boucle, tour lancé 44.4 s
+Circuit Zandvoort                               4.26    2962      0    104 false     4.2    26.5  boucle, tour lancé 42.8 s
+Baku City Circuit                               6.00    4124      0    202 false    17.6    17.5  boucle, tour lancé 53.5 s
+Marina Bay Street Circuit                       4.94    3398      0     28 false    16.7    13.2  boucle, tour lancé 49.7 s
+Circuit of the Americas                         5.51    3834      0      4 false     0.0    12.2  boucle, tour lancé 60.9 s
+Autódromo Hermanos Rodríguez                    4.30    2947      0     73 false    14.0    14.9  boucle, tour lancé 42.0 s
+Autódromo José Carlos Pace (Interlagos)         4.31    2997      0     44 false     1.9    24.1  boucle, tour lancé 40.6 s
+Las Vegas Strip Circuit                         6.20    4297      0      0 false     0.0    14.8  boucle, tour lancé 49.2 s
+Lusail International Circuit                    5.42    3782      0      0 false     0.0    29.8  boucle, tour lancé 49.9 s
+Yas Marina Circuit                              5.28    3681      0      0 false     0.0    11.3  boucle, tour lancé 54.6 s
+Autodromo Internazionale del Mugello            5.24    3655      0      0 false     0.0    52.3  boucle, tour lancé 45.9 s
+Autódromo Internacional do Algarve              4.65    3226      0     25 false     0.8    16.7  boucle, tour lancé 47.0 s
+Hockenheimring                                  4.57    3198      0    110 false    16.7    11.9  boucle, tour lancé 48.6 s
+Nürburgring Grand-Prix-Strecke                  5.15    3567      0     93 false     0.9    17.5  boucle, tour lancé 51.2 s
+Sepang International Circuit                    5.54    3856      0     40 false     0.0    14.1  boucle, tour lancé 55.1 s
+Istanbul Park                                   5.34    3724      0      0 false     0.0    15.0  boucle, tour lancé 50.4 s
+Circuit Paul Ricard                             5.84    4020      0      0 false     0.0    12.7  boucle, tour lancé 51.8 s
+Kyalami Grand Prix Circuit                      4.52    3144      0     95 false     0.0    20.9  boucle, tour lancé 43.0 s
+Fuji Speedway                                   4.56    3167      0      0 false     0.0    18.8  boucle, tour lancé 41.7 s
+WeatherTech Raceway Laguna Seca                 3.60    2501      0      0 false     0.0    20.1  boucle, tour lancé 35.9 s
+Watkins Glen International                      5.55    3799      0      0 false     0.0    35.1  boucle, tour lancé 45.8 s
+Circuit de la Sarthe (Le Mans)                 13.63    4292      0      0 false    10.4    22.5  boucle, tour lancé 53.5 s

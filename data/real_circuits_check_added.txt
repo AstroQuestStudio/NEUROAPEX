@@ -1,0 +1,3 @@
+1 circuits (official)
+circuit                                      km réel long. u  conf. réduit croise écart m R min u  oracle
+Suzuka International Racing Course              5.81    4045      0    174 false     4.7    19.4  boucle, tour lancé 53.3 s

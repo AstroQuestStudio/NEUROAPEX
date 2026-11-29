@@ -1,0 +1,8 @@
+{
+  "test_tracks": ["Hyperion DRS Arena", "Circuit du jeu 5", "Circuit du jeu 27", "Circuit du jeu 18", "Circuit du jeu 3", "Circuit du jeu 31", "Monsoon Typhoon GP"],
+  "results": [
+    {"name": "Apex Evolution", "completed_per_seed": [5.0, 0.0, 1.0, 5.0, 6.0, 6.0, 2.0, 6.0, 6.0, 2.0], "median_completed": 5.0, "mean_completed": 3.900, "median_lap_vs_oracle": 0.9835, "real_completed_per_seed": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "real_total": 34},
+    {"name": "μ+λ ES", "completed_per_seed": [7.0, 1.0, 4.0, 2.0, 6.0, 0.0, 2.0, 6.0, 6.0, 5.0], "median_completed": 5.0, "mean_completed": 3.900, "median_lap_vs_oracle": 1.0007, "real_completed_per_seed": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "real_total": 34},
+    {"name": "Darwin", "completed_per_seed": [7.0, 1.0, 6.0, 4.0, 6.0, 0.0, 4.0, 4.0, 0.0, 5.0], "median_completed": 4.0, "mean_completed": 3.700, "median_lap_vs_oracle": 0.9884, "real_completed_per_seed": [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], "real_total": 34}
+  ]
+}

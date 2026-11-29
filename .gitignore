@@ -1,0 +1,11 @@
+/target/
+/saves/
+/.cargo/
+/NEUROAPEX_v3/
+NEUROAPEX_v3.zip
+*.pdb
+NEUROAPEX.exe
+.DS_Store
+Thumbs.db
+/local/
+__pycache__/
